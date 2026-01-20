@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+
+faiss-cpu
+pymupdf
+
+torch==2.0.1+cpu
+sentence-transformers==2.2.2
